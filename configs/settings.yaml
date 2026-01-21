@@ -1,0 +1,12 @@
+app:
+  name: prism-aew
+  env: local
+  timezone: UTC
+
+services:
+  gdelt:
+    base_url: "https://api.gdeltproject.org/api/v2/doc/doc"
+
+storage:
+  database_url: "${DATABASE_URL}"
+  redis_url: "${REDIS_URL}"
